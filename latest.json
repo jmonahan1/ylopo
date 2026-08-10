@@ -1,0 +1,942 @@
+{
+  "asof": "2026-08-10T03:30:00Z",
+  "imported": 461,
+  "windows": [
+    {
+      "key": "w30",
+      "tab": "Last 30 Days",
+      "label": "Rolling 30 Days",
+      "sub": "11 Jul - 9 Aug 2026 - new-client motion only",
+      "leads": 570,
+      "booked": 256,
+      "notBooked": 314,
+      "dq": 175,
+      "owned": 315,
+      "queued": 255,
+      "touched": 403,
+      "avgmin": 1206.7076,
+      "junk": 75,
+      "channels": [
+        {
+          "k": "Organic",
+          "leads": 277,
+          "booked": 214,
+          "owned": 169,
+          "touched": 246,
+          "avgmin": 1133.08
+        },
+        {
+          "k": "Digital Ad",
+          "leads": 122,
+          "booked": 27,
+          "owned": 84,
+          "touched": 103,
+          "avgmin": 1292.38
+        },
+        {
+          "k": "Unattributed",
+          "leads": 66,
+          "booked": 3,
+          "owned": 21,
+          "touched": 10,
+          "avgmin": 1807.59
+        },
+        {
+          "k": "Webinar",
+          "leads": 57,
+          "booked": 1,
+          "owned": 3,
+          "touched": 6,
+          "avgmin": 330.09
+        },
+        {
+          "k": "Events",
+          "leads": 27,
+          "booked": 3,
+          "owned": 25,
+          "touched": 27,
+          "avgmin": 1420.27
+        },
+        {
+          "k": "AI Chat",
+          "leads": 11,
+          "booked": 1,
+          "owned": 3,
+          "touched": 5,
+          "avgmin": 1518.14
+        },
+        {
+          "k": "Sales Outreach",
+          "leads": 6,
+          "booked": 5,
+          "owned": 6,
+          "touched": 3,
+          "avgmin": 2814.85
+        },
+        {
+          "k": "Referral - Product Partner",
+          "leads": 1,
+          "booked": 0,
+          "owned": 1,
+          "touched": 1,
+          "avgmin": 9.57
+        },
+        {
+          "k": "Direct Outreach",
+          "leads": 1,
+          "booked": 1,
+          "owned": 1,
+          "touched": 1,
+          "avgmin": 1.97
+        },
+        {
+          "k": "Tier1_AffiliateReferral",
+          "leads": 1,
+          "booked": 0,
+          "owned": 1,
+          "touched": 1,
+          "avgmin": 0.03
+        },
+        {
+          "k": "CS Referral",
+          "leads": 1,
+          "booked": 1,
+          "owned": 1,
+          "touched": 0,
+          "avgmin": null
+        }
+      ],
+      "attended": 122,
+      "bookedOpps": 149,
+      "closers": [
+        {
+          "nm": "Morgan Hinchey",
+          "won": 11,
+          "mrr": 53420,
+          "lost": 17,
+          "sent": 14,
+          "signed": 11
+        },
+        {
+          "nm": "Ben Weaver",
+          "won": 10,
+          "mrr": 32200,
+          "lost": 22,
+          "sent": 11,
+          "signed": 10
+        },
+        {
+          "nm": "Tyrie Borges",
+          "won": 6,
+          "mrr": 15175,
+          "lost": 8,
+          "sent": 12,
+          "signed": 6
+        },
+        {
+          "nm": "Alexis Armetta",
+          "won": 6,
+          "mrr": 10620,
+          "lost": 12,
+          "sent": 8,
+          "signed": 6
+        },
+        {
+          "nm": "Shannon Arminio",
+          "won": 5,
+          "mrr": 9775,
+          "lost": 18,
+          "sent": 6,
+          "signed": 5
+        },
+        {
+          "nm": "Lester Kelley",
+          "won": 4,
+          "mrr": 7140,
+          "lost": 0,
+          "sent": 4,
+          "signed": 4
+        },
+        {
+          "nm": "Trey Smith-Carrion",
+          "won": 3,
+          "mrr": 6935,
+          "lost": 18,
+          "sent": 5,
+          "signed": 3
+        },
+        {
+          "nm": "Susan Newell",
+          "won": 3,
+          "mrr": 4555,
+          "lost": 0,
+          "sent": 3,
+          "signed": 3
+        },
+        {
+          "nm": "Luke Rodgers",
+          "won": 7,
+          "mrr": 3805,
+          "lost": 20,
+          "sent": 7,
+          "signed": 7
+        },
+        {
+          "nm": "Joseph Monahan",
+          "won": 1,
+          "mrr": 1795,
+          "lost": 1,
+          "sent": 1,
+          "signed": 1
+        },
+        {
+          "nm": "Amanda Ely",
+          "won": 0,
+          "mrr": 0,
+          "lost": 2,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Brian Karl",
+          "won": 0,
+          "mrr": 0,
+          "lost": 3,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Eric Lewis",
+          "won": 0,
+          "mrr": 0,
+          "lost": 3,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Gavin Nunnelley",
+          "won": 0,
+          "mrr": 0,
+          "lost": 6,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Hannah Kowalski",
+          "won": 0,
+          "mrr": 0,
+          "lost": 1,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Joesalie Solis",
+          "won": 0,
+          "mrr": 0,
+          "lost": 22,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Joshua Wojtas",
+          "won": 0,
+          "mrr": 0,
+          "lost": 1,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Katelyn Van West",
+          "won": 0,
+          "mrr": 0,
+          "lost": 5,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Kaye Fantone",
+          "won": 0,
+          "mrr": 0,
+          "lost": 2,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Ylopo CSM",
+          "won": 0,
+          "mrr": 0,
+          "lost": 2,
+          "sent": 0,
+          "signed": 0
+        }
+      ],
+      "lumpy": "163 closed-lost land in this window and they are not evenly spread. 3 Aug (24), 4 Aug (21) and 5 Aug (11) together hold 56 of them - 34% of the window over three days - and 21 Jul holds another 20 (12%). That is pipeline-hygiene sweeping, not deals lost on merit. Excluding those four days the window is 56 won against 88 lost, a 39% win rate rather than the 26% the raw numbers show."
+    },
+    {
+      "key": "mtd",
+      "tab": "August 2026",
+      "label": "Month to Date",
+      "sub": "1-9 Aug 2026 - partial month, 9 of 31 days",
+      "leads": 212,
+      "booked": 76,
+      "notBooked": 136,
+      "dq": 74,
+      "owned": 123,
+      "queued": 89,
+      "touched": 111,
+      "avgmin": 971.1033,
+      "junk": 10,
+      "channels": [
+        {
+          "k": "Organic",
+          "leads": 76,
+          "booked": 61,
+          "owned": 54,
+          "touched": 62,
+          "avgmin": 782.6
+        },
+        {
+          "k": "Digital Ad",
+          "leads": 41,
+          "booked": 10,
+          "owned": 35,
+          "touched": 26,
+          "avgmin": 915.57
+        },
+        {
+          "k": "Unattributed",
+          "leads": 37,
+          "booked": 2,
+          "owned": 12,
+          "touched": 1,
+          "avgmin": 2858.0
+        },
+        {
+          "k": "Webinar",
+          "leads": 35,
+          "booked": 0,
+          "owned": 1,
+          "touched": 0,
+          "avgmin": null
+        },
+        {
+          "k": "Events",
+          "leads": 19,
+          "booked": 2,
+          "owned": 18,
+          "touched": 19,
+          "avgmin": 1437.07
+        },
+        {
+          "k": "AI Chat",
+          "leads": 2,
+          "booked": 0,
+          "owned": 1,
+          "touched": 1,
+          "avgmin": 3806.38
+        },
+        {
+          "k": "Sales Outreach",
+          "leads": 1,
+          "booked": 1,
+          "owned": 1,
+          "touched": 1,
+          "avgmin": 1488.42
+        },
+        {
+          "k": "Referral - Product Partner",
+          "leads": 1,
+          "booked": 0,
+          "owned": 1,
+          "touched": 1,
+          "avgmin": 9.57
+        }
+      ],
+      "attended": 22,
+      "bookedOpps": 32,
+      "closers": [
+        {
+          "nm": "Morgan Hinchey",
+          "won": 2,
+          "mrr": 30590,
+          "lost": 5,
+          "sent": 5,
+          "signed": 2
+        },
+        {
+          "nm": "Trey Smith-Carrion",
+          "won": 2,
+          "mrr": 4390,
+          "lost": 7,
+          "sent": 2,
+          "signed": 2
+        },
+        {
+          "nm": "Luke Rodgers",
+          "won": 2,
+          "mrr": 975,
+          "lost": 15,
+          "sent": 2,
+          "signed": 2
+        },
+        {
+          "nm": "Lester Kelley",
+          "won": 1,
+          "mrr": 395,
+          "lost": 0,
+          "sent": 1,
+          "signed": 1
+        },
+        {
+          "nm": "Alexis Armetta",
+          "won": 0,
+          "mrr": 0,
+          "lost": 3,
+          "sent": 1,
+          "signed": 0
+        },
+        {
+          "nm": "Ben Weaver",
+          "won": 0,
+          "mrr": 0,
+          "lost": 4,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Brian Karl",
+          "won": 0,
+          "mrr": 0,
+          "lost": 2,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Eric Lewis",
+          "won": 0,
+          "mrr": 0,
+          "lost": 3,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Gavin Nunnelley",
+          "won": 0,
+          "mrr": 0,
+          "lost": 3,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Hannah Kowalski",
+          "won": 0,
+          "mrr": 0,
+          "lost": 2,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Joesalie Solis",
+          "won": 0,
+          "mrr": 0,
+          "lost": 15,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Katelyn Van West",
+          "won": 0,
+          "mrr": 0,
+          "lost": 2,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Kaye Fantone",
+          "won": 0,
+          "mrr": 0,
+          "lost": 1,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Mike Galvin",
+          "won": 0,
+          "mrr": 0,
+          "lost": 4,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Shannon Arminio",
+          "won": 0,
+          "mrr": 0,
+          "lost": 4,
+          "sent": 0,
+          "signed": 0
+        },
+        {
+          "nm": "Tyrie Borges",
+          "won": 0,
+          "mrr": 0,
+          "lost": 3,
+          "sent": 2,
+          "signed": 1
+        },
+        {
+          "nm": "Ylopo CSM",
+          "won": 0,
+          "mrr": 0,
+          "lost": 1,
+          "sent": 0,
+          "signed": 0
+        }
+      ],
+      "lumpy": "74 closed-lost so far in August, but 56 of them (76%) were closed on just three days: 3 Aug (24), 4 Aug (21) and 5 Aug (11). Read as a bulk hygiene sweep. Excluding those three days August is 7 won against 18 lost - a 28% win rate - versus the 9% the raw numbers imply.",
+      "partial": true,
+      "momKey": "2026-08"
+    }
+  ],
+  "w7": {
+    "tab": "Sales Leadership",
+    "label": "Last 7 Days",
+    "sub": "3-9 Aug 2026 - operational and data-integrity read",
+    "leads": 188,
+    "booked": 63,
+    "notBooked": 125,
+    "dq": 67,
+    "owned": 108,
+    "queued": 80,
+    "touched": 89,
+    "avgmin": 574.382,
+    "junk": 7,
+    "channels": [
+      {
+        "k": "Organic",
+        "leads": 61,
+        "booked": 48,
+        "owned": 44,
+        "touched": 47,
+        "avgmin": 293.05
+      },
+      {
+        "k": "Digital Ad",
+        "leads": 37,
+        "booked": 10,
+        "owned": 32,
+        "touched": 22,
+        "avgmin": 493.09
+      },
+      {
+        "k": "Unattributed",
+        "leads": 35,
+        "booked": 2,
+        "owned": 12,
+        "touched": 0,
+        "avgmin": null
+      },
+      {
+        "k": "Webinar",
+        "leads": 35,
+        "booked": 0,
+        "owned": 1,
+        "touched": 0,
+        "avgmin": null
+      },
+      {
+        "k": "Events",
+        "leads": 18,
+        "booked": 2,
+        "owned": 17,
+        "touched": 18,
+        "avgmin": 1388.93
+      },
+      {
+        "k": "Sales Outreach",
+        "leads": 1,
+        "booked": 1,
+        "owned": 1,
+        "touched": 1,
+        "avgmin": 1488.42
+      },
+      {
+        "k": "Referral - Product Partner",
+        "leads": 1,
+        "booked": 0,
+        "owned": 1,
+        "touched": 1,
+        "avgmin": 9.57
+      }
+    ],
+    "stl": {
+      "b1": 35,
+      "b4": 44,
+      "b24": 81,
+      "leads": 188,
+      "touched": 89,
+      "avgmin": 574.382
+    },
+    "bookedStatus": [
+      {
+        "k": "Booked",
+        "c": 55
+      },
+      {
+        "k": "No status set",
+        "c": 7
+      },
+      {
+        "k": "Not Booked",
+        "c": 1
+      }
+    ]
+  },
+  "reps": [
+    {
+      "nm": "Joshua Wojtas",
+      "role": "Sales JAE",
+      "email": "jwojtas@ylopo.com",
+      "task": 552,
+      "lead": 530,
+      "contact": 21,
+      "dials": 262,
+      "disp": 254,
+      "conn": 36
+    },
+    {
+      "nm": "Gavin Nunnelley",
+      "role": "Sales JAE",
+      "email": "gnunnelley@ylopo.com",
+      "task": 545,
+      "lead": 494,
+      "contact": 50,
+      "dials": 209,
+      "disp": 205,
+      "conn": 33
+    },
+    {
+      "nm": "Katherine Cancio",
+      "role": "Sales BDR",
+      "email": "kcancio@ylopo.com",
+      "task": 543,
+      "lead": 520,
+      "contact": 23,
+      "dials": 270,
+      "disp": 267,
+      "conn": 23
+    },
+    {
+      "nm": "Morgan Hinchey",
+      "role": "Sales AE",
+      "email": "mhinchey@ylopo.com",
+      "task": 479,
+      "lead": 170,
+      "contact": 302,
+      "dials": 69,
+      "disp": 1,
+      "conn": 0
+    },
+    {
+      "nm": "Geneglen La Paz",
+      "role": "Sales BDR",
+      "email": "glapaz@ylopo.com",
+      "task": 466,
+      "lead": 370,
+      "contact": 96,
+      "dials": 253,
+      "disp": 247,
+      "conn": 26
+    },
+    {
+      "nm": "Tyrie Borges",
+      "role": "Sales AE",
+      "email": "tborges@ylopo.com",
+      "task": 431,
+      "lead": 278,
+      "contact": 125,
+      "dials": 73,
+      "disp": 60,
+      "conn": 10
+    },
+    {
+      "nm": "Rucel Jamelarin",
+      "role": "Sales BDR",
+      "email": "rjamelarin@ylopo.com",
+      "task": 420,
+      "lead": 347,
+      "contact": 70,
+      "dials": 188,
+      "disp": 182,
+      "conn": 30
+    },
+    {
+      "nm": "Jerom Planas",
+      "role": "Sales BDR",
+      "email": "jplanas@ylopo.com",
+      "task": 412,
+      "lead": 343,
+      "contact": 68,
+      "dials": 268,
+      "disp": 262,
+      "conn": 26
+    },
+    {
+      "nm": "Shannon Arminio",
+      "role": "Sales AE",
+      "email": "sarminio@ylopo.com",
+      "task": 403,
+      "lead": 171,
+      "contact": 207,
+      "dials": 64,
+      "disp": 0,
+      "conn": 0
+    },
+    {
+      "nm": "Lester Kelley",
+      "role": "Sales AE",
+      "email": "lkelley@ylopo.com",
+      "task": 388,
+      "lead": 342,
+      "contact": 40,
+      "dials": 137,
+      "disp": 3,
+      "conn": 2
+    },
+    {
+      "nm": "Brian Karl",
+      "role": "Sales JAE",
+      "email": "bkarl@ylopo.com",
+      "task": 379,
+      "lead": 367,
+      "contact": 12,
+      "dials": 188,
+      "disp": 177,
+      "conn": 17
+    },
+    {
+      "nm": "Luke Rodgers",
+      "role": "Maverick AE",
+      "email": "lrodgers@maverickre.com",
+      "task": 362,
+      "lead": 148,
+      "contact": 214,
+      "dials": 128,
+      "disp": 1,
+      "conn": 1
+    },
+    {
+      "nm": "Mary Ann Garcia",
+      "role": "Sales BDR",
+      "email": "maryann.garcia@ylopo.com",
+      "task": 308,
+      "lead": 67,
+      "contact": 237,
+      "dials": 169,
+      "disp": 165,
+      "conn": 28
+    },
+    {
+      "nm": "Trey Smith-Carrion",
+      "role": "Sales AE",
+      "email": "tcarrion@ylopo.com",
+      "task": 277,
+      "lead": 152,
+      "contact": 119,
+      "dials": 85,
+      "disp": 80,
+      "conn": 18
+    },
+    {
+      "nm": "Alexis Armetta",
+      "role": "Sales AE",
+      "email": "aarmetta@ylopo.com",
+      "task": 269,
+      "lead": 175,
+      "contact": 94,
+      "dials": 39,
+      "disp": 38,
+      "conn": 12
+    },
+    {
+      "nm": "Gabriel Giansante",
+      "role": "Sales JAE",
+      "email": "ggiansante@ylopo.com",
+      "task": 255,
+      "lead": 254,
+      "contact": 0,
+      "dials": 75,
+      "disp": 68,
+      "conn": 12
+    },
+    {
+      "nm": "Jeng Adona",
+      "role": "Sales BDR",
+      "email": "madona@ylopo.com",
+      "task": 199,
+      "lead": 199,
+      "contact": 0,
+      "dials": 39,
+      "disp": 38,
+      "conn": 5
+    },
+    {
+      "nm": "Joesalie Solis",
+      "role": "Maverick BDR",
+      "email": "jsolis@maverickre.com",
+      "task": 106,
+      "lead": 25,
+      "contact": 81,
+      "dials": 43,
+      "disp": 41,
+      "conn": 4
+    },
+    {
+      "nm": "Jon James Uy",
+      "role": "Sales BDR",
+      "email": "juy@ylopo.com",
+      "task": 99,
+      "lead": 3,
+      "contact": 15,
+      "dials": 29,
+      "disp": 28,
+      "conn": 9
+    },
+    {
+      "nm": "Ben Weaver",
+      "role": "Sales AE",
+      "email": "bweaver@ylopo.com",
+      "task": 93,
+      "lead": 52,
+      "contact": 41,
+      "dials": 14,
+      "disp": 0,
+      "conn": 0
+    },
+    {
+      "nm": "JP Halili",
+      "role": "Sales BDR",
+      "email": "jhalili@ylopo.com",
+      "task": 55,
+      "lead": 0,
+      "contact": 16,
+      "dials": 25,
+      "disp": 24,
+      "conn": 4
+    },
+    {
+      "nm": "Amanda Ely",
+      "role": "Sales Team Lead",
+      "email": "aely@ylopo.com",
+      "task": 18,
+      "lead": 14,
+      "contact": 0,
+      "dials": 9,
+      "disp": 5,
+      "conn": 0
+    },
+    {
+      "nm": "Jamie Crain",
+      "role": "Head of Sales",
+      "email": "jcrain@ylopo.com",
+      "task": 9,
+      "lead": 0,
+      "contact": 9,
+      "dials": 1,
+      "disp": 1,
+      "conn": 0
+    },
+    {
+      "nm": "Joseph Monahan",
+      "role": "Head of Sales",
+      "email": "jmonahan@ylopo.com",
+      "task": 2,
+      "lead": 0,
+      "contact": 0,
+      "dials": 0,
+      "disp": 0,
+      "conn": 0
+    },
+    {
+      "nm": "Susan Newell",
+      "role": "Sales AE",
+      "email": "snewell@ylopo.com",
+      "task": 2,
+      "lead": 0,
+      "contact": 1,
+      "dials": 1,
+      "disp": 0,
+      "conn": 0
+    }
+  ],
+  "attr": {
+    "lead": 5021,
+    "contactNo": 1504,
+    "contactOpp": 337,
+    "other": 210
+  },
+  "mom": [
+    {
+      "m": "2026-03",
+      "leads": 1295,
+      "booked": 372,
+      "won": 72,
+      "mrr": 136869,
+      "lost": 199,
+      "sent": 85,
+      "signed": 73
+    },
+    {
+      "m": "2026-04",
+      "leads": 1090,
+      "booked": 320,
+      "won": 64,
+      "mrr": 140924,
+      "lost": 105,
+      "sent": 75,
+      "signed": 64
+    },
+    {
+      "m": "2026-05",
+      "leads": 1005,
+      "booked": 325,
+      "won": 80,
+      "mrr": 126256,
+      "lost": 179,
+      "sent": 90,
+      "signed": 82
+    },
+    {
+      "m": "2026-06",
+      "leads": 696,
+      "booked": 248,
+      "won": 58,
+      "mrr": 96014,
+      "lost": 1022,
+      "sent": 67,
+      "signed": 59,
+      "purge": true
+    },
+    {
+      "m": "2026-07",
+      "leads": 507,
+      "booked": 257,
+      "won": 66,
+      "mrr": 144620,
+      "lost": 206,
+      "sent": 74,
+      "signed": 63
+    },
+    {
+      "m": "2026-08",
+      "leads": 212,
+      "booked": 76,
+      "won": 7,
+      "mrr": 36350,
+      "lost": 74,
+      "sent": 13,
+      "signed": 8,
+      "purge": true,
+      "partial": true
+    }
+  ]
+}
